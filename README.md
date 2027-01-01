@@ -61,4 +61,4 @@ QuizMaster is a beginner-friendly, command-line quiz application developed using
 Nilakshi Finavia
 
 B.Tech – Information Technology | JG University
-:::
+:::"# QuizMaster-Python" 
